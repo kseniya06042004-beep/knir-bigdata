@@ -1,0 +1,4 @@
+
+# ignore big local data
+/dags/data/raw/
+/dwh/postgres-data/
